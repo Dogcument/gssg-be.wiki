@@ -1,1 +1,1 @@
-Welcome to the gssg-be wiki!
+### [구현한 기술](https://github.com/Dogcument/gssg-be/wiki/%EA%B5%AC%ED%98%84%ED%95%9C-%EA%B8%B0%EC%88%A0)
